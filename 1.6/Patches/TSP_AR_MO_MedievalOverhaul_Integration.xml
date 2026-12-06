@@ -160,11 +160,12 @@
 		</match>
 		<!-- If the first XPATH does not exist, the original code stands. -->
 	</Operation>
-	
+
+	<!--
 	<Operation Class="PatchOperationConditional">
-	<!-- Does this exist? -->
+	 Does this exist?
 		<xpath>Defs/ThingDef[defName="Mashed_Ashlands_VolcanicEbony"]</xpath>
-		<!-- If it does, insert this in the same bracket. -->
+		If it does, insert this in the same bracket.
 		<match Class="PatchOperationInsert">
 			<xpath>Defs/ThingDef/stuffProps/categories/li[text()="Mashed_Ashlands_Crystalline"]</xpath>
 			<success>Always</success>
@@ -174,8 +175,9 @@
 				<li>Stony</li>
 			</value>
 		</match>
-		<!-- If the first XPATH does not exist, the original code stands. -->
+		If the first XPATH does not exist, the original code stands.
 	</Operation>
+	-->
 	
 	<Operation Class="PatchOperationConditional">
 	<!-- Does this exist? -->
